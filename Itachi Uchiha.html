@@ -1,0 +1,397 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Itachi Uchiha</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+/* Layout: a quiet night-sky hero with a drifting feather field, then a
+   two-column profile, a vertical timeline, a technique index and a short essay. */
+:root {
+  --ink: #0f0d16;        /* night ground, tinted violet */
+  --panel: #171421;      /* raised surface */
+  --line: #2b2638;       /* hairlines */
+  --bone: #e8e3ec;       /* primary text */
+  --mist: #a29bb1;       /* secondary text */
+  --rose: #d2455f;       /* single accent: dried crimson-rose */
+  --rose-soft: rgba(210, 69, 95, 0.14);
+
+  --f-display: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+  --f-body: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --t-xs: 0.75rem;
+  --t-s: 0.875rem;
+  --t-b: 1.0625rem;
+  --t-l: 1.3125rem;
+  --t-xl: clamp(1.75rem, 4.2vw, 2.5rem);
+  --t-hero: clamp(3.25rem, 12.5vw, 8.5rem);
+
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--bone);
+  font-family: var(--f-body);
+  font-size: var(--t-b);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.wrap {
+  width: 100%;
+  max-width: 1120px;
+  margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.band { position: relative; padding-block: clamp(3rem, 8vw, 6rem); }
+.band + .band { border-top: 1px solid var(--line); }
+
+h1, h2, h3 { font-family: var(--f-display); font-weight: 700; margin: 0; text-wrap: balance; line-height: 1.15; }
+p { margin: 0; }
+a { color: var(--rose); text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--rose); outline-offset: 3px; }
+
+.label {
+  font-family: var(--f-mono);
+  font-size: var(--t-xs);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--mist);
+}
+.label.accent { color: var(--rose); }
+
+/* ---------- Hero ---------- */
+.hero { overflow: hidden; padding-block: clamp(2.5rem, 7vw, 5rem) clamp(3.5rem, 9vw, 7rem); }
+.hero canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.moon {
+  position: absolute;
+  right: max(-6rem, -8vw);
+  top: clamp(1rem, 6vw, 4rem);
+  width: clamp(14rem, 38vw, 30rem);
+  aspect-ratio: 1;
+  max-width: 100%;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 34% 30%, rgba(232, 227, 236, 0.20), rgba(232, 227, 236, 0.05) 60%, transparent 72%),
+    radial-gradient(circle, rgba(210, 69, 95, 0.16), transparent 70%);
+  box-shadow: 0 0 0 1px rgba(232, 227, 236, 0.08), 0 0 120px 10px rgba(210, 69, 95, 0.10);
+  pointer-events: none;
+}
+.hero .wrap { position: relative; }
+.hero-top { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; margin-bottom: clamp(2rem, 6vw, 4.5rem); }
+.spoiler {
+  font-family: var(--f-mono); font-size: var(--t-xs); letter-spacing: 0.08em;
+  color: var(--rose); border: 1px solid var(--rose); background: var(--rose-soft);
+  padding: 0.3rem 0.7rem; border-radius: 2px;
+}
+.hero-grid { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(1rem, 4vw, 3rem); align-items: start; }
+.kanji {
+  writing-mode: vertical-rl;
+  font-family: var(--f-display);
+  font-weight: 700;
+  font-size: clamp(1.6rem, 5.2vw, 3.4rem);
+  letter-spacing: 0.3em;
+  color: var(--rose);
+  line-height: 1;
+  border-right: 1px solid var(--line);
+  padding-right: clamp(0.75rem, 2vw, 1.5rem);
+  min-height: 9em;
+}
+.hero h1 { font-size: var(--t-hero); font-weight: 800; letter-spacing: -0.02em; line-height: 0.95; }
+.hero h1 span { display: block; }
+.hero h1 span + span { padding-left: clamp(1rem, 6vw, 5rem); color: var(--mist); }
+.lede { margin-top: clamp(1.5rem, 4vw, 2.5rem); max-width: 34rem; font-size: var(--t-l); line-height: 1.6; color: var(--bone); }
+.lede em { font-style: normal; color: var(--rose); }
+
+/* ---------- Section heads ---------- */
+.head { display: grid; gap: 0.75rem; margin-bottom: clamp(1.75rem, 4vw, 3rem); max-width: 40rem; }
+.head h2 { font-size: var(--t-xl); }
+
+/* ---------- Profile ---------- */
+.profile { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; }
+.row { display: grid; grid-template-columns: minmax(7.5rem, 11rem) minmax(0, 1fr); gap: 1rem; padding-block: 0.95rem; border-top: 1px solid var(--line); }
+.row:last-child { border-bottom: 1px solid var(--line); }
+.row dt { font-family: var(--f-mono); font-size: var(--t-xs); letter-spacing: 0.14em; text-transform: uppercase; color: var(--mist); padding-top: 0.3em; }
+.row dd { margin: 0; }
+@media (max-width: 480px) { .row { grid-template-columns: minmax(0, 1fr); gap: 0.15rem; } }
+
+/* ---------- Timeline ---------- */
+.timeline { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.timeline li { display: grid; grid-template-columns: minmax(4.5rem, 7rem) minmax(0, 1fr); gap: clamp(1rem, 3vw, 2.5rem); position: relative; padding-bottom: 2rem; }
+.timeline li:last-child { padding-bottom: 0; }
+.age { font-family: var(--f-display); font-weight: 800; font-size: var(--t-l); line-height: 1.2; text-align: right; }
+.age small { display: block; font-family: var(--f-mono); font-weight: 400; font-size: var(--t-xs); letter-spacing: 0.14em; text-transform: uppercase; color: var(--mist); }
+.event { position: relative; padding-left: clamp(1.25rem, 3vw, 2rem); border-left: 1px solid var(--line); }
+.event::before { content: ""; position: absolute; left: -5px; top: 0.6em; width: 9px; height: 9px; border-radius: 50%; background: var(--ink); border: 2px solid var(--mist); }
+.event.key::before { background: var(--rose); border-color: var(--rose); }
+.event h3 { font-size: var(--t-l); margin-bottom: 0.25rem; }
+.event p { color: var(--mist); max-width: 38rem; }
+.timeline li:last-child .event { border-left-color: transparent; }
+@media (max-width: 480px) {
+  .timeline li { grid-template-columns: minmax(0, 1fr); gap: 0.4rem; }
+  .age { text-align: left; }
+  .age small { display: inline; margin-left: 0.5rem; }
+}
+
+/* ---------- Techniques ---------- */
+.techniques { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.tech { background: var(--panel); padding: 1.5rem; display: grid; gap: 0.6rem; align-content: start; min-width: 0; }
+.tech .jp { font-family: var(--f-display); color: var(--rose); font-size: var(--t-s); letter-spacing: 0.18em; }
+.tech h3 { font-size: var(--t-l); }
+.tech p { color: var(--mist); font-size: var(--t-s); line-height: 1.65; }
+.tech .kind { font-family: var(--f-mono); font-size: var(--t-xs); letter-spacing: 0.12em; text-transform: uppercase; color: var(--mist); }
+
+/* ---------- Essay ---------- */
+.essay { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(2rem, 5vw, 3.5rem); }
+@media (min-width: 860px) { .essay { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(2rem, 4vw, 3.5rem); } }
+.essay article { display: grid; gap: 0.9rem; align-content: start; }
+.essay h3 { font-size: var(--t-l); }
+.essay p { color: var(--mist); max-width: 34rem; }
+.pull {
+  margin-top: clamp(2.5rem, 6vw, 4rem);
+  font-family: var(--f-display); font-weight: 700;
+  font-size: clamp(1.5rem, 3.6vw, 2.25rem); line-height: 1.35;
+  max-width: 44rem; text-wrap: balance;
+}
+.pull span { color: var(--rose); }
+
+/* ---------- Footer ---------- */
+footer { border-top: 1px solid var(--line); padding-block: 2rem 2.5rem; }
+footer p { color: var(--mist); font-size: var(--t-s); max-width: 46rem; }
+</style>
+
+<header class="band hero">
+  <canvas id="feathers" aria-hidden="true"></canvas>
+  <div class="moon" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero-top">
+      <span class="label">Naruto &middot; Fan profile</span>
+      <span class="spoiler">Contains spoilers for the full story</span>
+    </div>
+    <div class="hero-grid">
+      <div class="kanji" lang="ja">うちはイタチ</div>
+      <div>
+        <h1><span>Itachi</span><span>Uchiha</span></h1>
+        <p class="lede">A prodigy of the Hidden Leaf, an elder brother, and the man who let an entire world believe the worst of him so that <em>one person</em> could live.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="band" id="profile">
+    <div class="wrap">
+      <div class="head">
+        <span class="label accent">At a glance</span>
+        <h2>The facts before the legend</h2>
+      </div>
+      <dl class="profile">
+        <div class="row"><dt>Series</dt><dd>Naruto and Naruto Shippuden, created by Masashi Kishimoto</dd></div>
+        <div class="row"><dt>Village</dt><dd>Konohagakure, the Hidden Leaf</dd></div>
+        <div class="row"><dt>Clan</dt><dd>Uchiha</dd></div>
+        <div class="row"><dt>Family</dt><dd>Fugaku (father), Mikoto (mother), Sasuke (younger brother)</dd></div>
+        <div class="row"><dt>Birthday</dt><dd>June 9</dd></div>
+        <div class="row"><dt>Roles</dt><dd>Konoha shinobi, ANBU captain, later a member of the Akatsuki</dd></div>
+        <div class="row"><dt>Voiced by</dt><dd>Hideo Ishikawa (Japanese), Crispin Freeman (English)</dd></div>
+        <div class="row"><dt>Age at death</dt><dd>21</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band" id="timeline">
+    <div class="wrap">
+      <div class="head">
+        <span class="label accent">Timeline</span>
+        <h2>A short life, in order</h2>
+        <p style="color: var(--mist)">Ages follow the series and its official databooks. The order matters here, because much of the story is about what he did when and what everyone else knew about it.</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <div class="age">Age 4<small>Early years</small></div>
+          <div class="event"><h3>A child who has seen war</h3><p>He witnesses the Third Shinobi War as a small boy. The experience shapes how he thinks about peace, and why he will later value it above almost everything.</p></div>
+        </li>
+        <li>
+          <div class="age">Age 7<small>Academy</small></div>
+          <div class="event"><h3>Graduates the Ninja Academy</h3><p>His talent is obvious early, and the village starts measuring other children against him.</p></div>
+        </li>
+        <li>
+          <div class="age">Age 8<small>Sharingan</small></div>
+          <div class="event"><h3>Awakens the Sharingan</h3><p>The Uchiha bloodline ability appears years before most clan members manage it.</p></div>
+        </li>
+        <li>
+          <div class="age">Age 10<small>Promotion</small></div>
+          <div class="event"><h3>Becomes a Chunin</h3><p>He leads missions while still a child, and takes on a level of responsibility that sets him apart from his peers.</p></div>
+        </li>
+        <li>
+          <div class="age">Age 13<small>The turning point</small></div>
+          <div class="event key"><h3>ANBU captain, and the night the clan ends</h3><p>He becomes an ANBU captain. In the same year the Uchiha clan is destroyed in a single night, and Sasuke is spared. The village sees a traitor. The full truth surfaces only much later.</p></div>
+        </li>
+        <li>
+          <div class="age">After<small>Akatsuki</small></div>
+          <div class="event"><h3>Leaves the village and joins the Akatsuki</h3><p>He lives as a wanted criminal while quietly watching over Konoha and Sasuke. His health declines throughout these years.</p></div>
+        </li>
+        <li>
+          <div class="age">Age 21<small>Final fight</small></div>
+          <div class="event key"><h3>The last battle with Sasuke</h3><p>He dies after facing his brother, having shaped Sasuke into the person who would be strong enough to continue without him.</p></div>
+        </li>
+        <li>
+          <div class="age">Later<small>War arc</small></div>
+          <div class="event"><h3>Returns during the Fourth Great Ninja War</h3><p>Brought back against his will, he finally gets to speak plainly to Sasuke and fights alongside Naruto.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" id="techniques">
+    <div class="wrap">
+      <div class="head">
+        <span class="label accent">Techniques</span>
+        <h2>A fighter who preferred not to fight</h2>
+        <p style="color: var(--mist)">Itachi is known for ending battles quickly, often through illusion, and for rarely using more power than a situation required.</p>
+      </div>
+      <div class="techniques">
+        <div class="tech"><span class="jp" lang="ja">写輪眼</span><span class="kind">Dojutsu</span><h3>Sharingan</h3><p>The Uchiha eye that reads and copies movement. His mastery of it shows in how little effort his fights seem to cost him.</p></div>
+        <div class="tech"><span class="jp" lang="ja">月読</span><span class="kind">Genjutsu</span><h3>Tsukuyomi</h3><p>An illusion that traps the target in a world where Itachi controls time and space. A few seconds outside can feel like days inside.</p></div>
+        <div class="tech"><span class="jp" lang="ja">天照</span><span class="kind">Ninjutsu</span><h3>Amaterasu</h3><p>Black flames that keep burning until the target is gone. Using it strains the eye, which is why he saves it for the moments that count.</p></div>
+        <div class="tech"><span class="jp" lang="ja">須佐能乎</span><span class="kind">Ninjutsu</span><h3>Susanoo</h3><p>A towering spectral guardian equipped with a sword and a shield. It serves as both his strongest attack and his most reliable defense.</p></div>
+        <div class="tech"><span class="jp" lang="ja">伊邪那美</span><span class="kind">Genjutsu</span><h3>Izanami</h3><p>A looping illusion that ends only when the target accepts their situation. A late revelation about how and why he used it recasts his whole character.</p></div>
+        <div class="tech"><span class="jp" lang="ja">火遁</span><span class="kind">Ninjutsu</span><h3>Fire Release</h3><p>Large fireballs that show his reach as a standard Uchiha shinobi. Most fans remember him for subtler tools than this one.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="why">
+    <div class="wrap">
+      <div class="head">
+        <span class="label accent">Why he lasts</span>
+        <h2>Why people are still arguing about him</h2>
+      </div>
+      <div class="essay">
+        <article>
+          <h3>A hard moral question</h3>
+          <p>He chooses a terrible act to prevent something he believes would be worse. Some fans read that as the highest form of sacrifice. Others point out that he was thirteen, that the village elders pushed him toward it, and that a better path might have existed. The story lets both readings stand.</p>
+        </article>
+        <article>
+          <h3>A story told backwards</h3>
+          <p>Early on, everything the audience learns about him comes through Sasuke's hatred. The later reveal does more than add facts. It makes viewers rewatch earlier scenes and notice how carefully he was always protecting his brother.</p>
+        </article>
+        <article>
+          <h3>Meaning in small gestures</h3>
+          <p>He rarely explains himself. A brief touch to a forehead or a few unfinished words carry more than a speech could. That restraint is a large part of why people remember him more than louder characters.</p>
+        </article>
+      </div>
+      <p class="pull">He is remembered less for what he could do than for <span>what he chose not to say.</span></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>An unofficial fan page. Naruto and its characters belong to Masashi Kishimoto, Shueisha, TV Tokyo and Studio Pierrot. This page uses original abstract artwork and written commentary only, and is not affiliated with or endorsed by the rights holders.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var canvas = document.getElementById('feathers');
+  var ctx = canvas.getContext('2d');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var W = 0, H = 0, dpr = 1, items = [], raf = 0;
+
+  function size() {
+    var r = canvas.getBoundingClientRect();
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = r.width; H = r.height;
+    canvas.width = Math.round(W * dpr);
+    canvas.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+
+  function make(initial) {
+    var s = 8 + Math.random() * 22;
+    return {
+      x: Math.random() * W,
+      y: initial ? Math.random() * H : -s * 2,
+      s: s,
+      vy: 0.12 + Math.random() * 0.35,
+      sway: 8 + Math.random() * 26,
+      phase: Math.random() * Math.PI * 2,
+      freq: 0.0004 + Math.random() * 0.0007,
+      rot: Math.random() * Math.PI * 2,
+      vr: (Math.random() - 0.5) * 0.004,
+      a: 0.06 + Math.random() * 0.16,
+      accent: Math.random() < 0.18
+    };
+  }
+
+  function seed() {
+    var n = Math.max(14, Math.min(34, Math.round(W / 36)));
+    items = [];
+    for (var i = 0; i < n; i++) items.push(make(true));
+  }
+
+  function draw(t) {
+    ctx.clearRect(0, 0, W, H);
+    for (var i = 0; i < items.length; i++) {
+      var f = items[i];
+      var x = f.x + Math.sin(t * f.freq + f.phase) * f.sway;
+      ctx.save();
+      ctx.translate(x, f.y);
+      ctx.rotate(f.rot);
+      var col = f.accent ? '210,69,95' : '232,227,236';
+      ctx.fillStyle = 'rgba(' + col + ',' + f.a + ')';
+      ctx.beginPath();
+      ctx.moveTo(0, -f.s);
+      ctx.quadraticCurveTo(f.s * 0.42, 0, 0, f.s);
+      ctx.quadraticCurveTo(-f.s * 0.42, 0, 0, -f.s);
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(' + col + ',' + Math.min(f.a * 2, 0.4) + ')';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(0, -f.s);
+      ctx.lineTo(0, f.s * 1.25);
+      ctx.stroke();
+      ctx.restore();
+    }
+  }
+
+  function step(t) {
+    for (var i = 0; i < items.length; i++) {
+      var f = items[i];
+      f.y += f.vy;
+      f.rot += f.vr;
+      if (f.y > H + f.s * 2) items[i] = make(false);
+    }
+    draw(t);
+    raf = requestAnimationFrame(step);
+  }
+
+  function start() {
+    cancelAnimationFrame(raf);
+    size();
+    seed();
+    if (reduce) { draw(0); } else { raf = requestAnimationFrame(step); }
+  }
+
+  var timer;
+  window.addEventListener('resize', function () {
+    clearTimeout(timer);
+    timer = setTimeout(start, 150);
+  });
+  document.addEventListener('visibilitychange', function () {
+    if (reduce) return;
+    if (document.hidden) cancelAnimationFrame(raf);
+    else raf = requestAnimationFrame(step);
+  });
+  start();
+})();
+</script>
+
+</body></html>
